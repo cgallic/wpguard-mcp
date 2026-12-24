@@ -1,5 +1,7 @@
 # WPGuard
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-cgallic-wpguard-mcp-4ab511a5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-cgallic-wpguard-mcp-4ab511a5)
+
 **Put your AI assistant to work on WordPress. Preview the edit. Keep the corrections that matter.**
 
 WPGuard connects an MCP client to WordPress so it can inspect a site, update content and settings, and return a record of its changes. When you teach it a supported correction, future edits to that exact target are checked before they are applied.
